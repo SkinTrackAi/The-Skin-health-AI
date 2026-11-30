@@ -1,0 +1,4 @@
+[build]
+  command = "mkdir -p public && cp index.html manifest.webmanifest sw.js _headers icon-180.png icon-192.png icon-512.png face-model-1.js face-model-2.js face-model-3.js face-model-4.js app.js public/"
+  publish = "public"
+  functions = "netlify/functions"
